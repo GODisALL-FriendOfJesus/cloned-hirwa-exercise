@@ -201,3 +201,110 @@ Before starting this exercise, Go through **Branching Model** and **Contribution
    - Collaboration often involves pulling changes from the remote repository made by others.
 
    **Challenge:** Navigate to Github and make some changes inside your `README` file that you created on your `main` branch and in your local environment use `git pull origin <branch-name>` (replace `<branch-name>` with the actual branch you want to pull) to fetch changes from the remote repository's `main` branch and merge them into your local `main` branch. Address any merge conflicts that might arise.
+
+
+## Git challenge part1
+```bash
+PS C:\Users\Malaika\cloned-hirwa-exercise>cd Git-exerciseit-exercise> git commit --amend -m "adding 
+test4.md and update project"
+[main 53a6f1c] adding test4.md and update p
+ Date: Tue Jun 9 15:57:53 2026 +0200
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 test4.md
+PS C:\Users\Malaika\cloned-hirwa-exercise\G
+it-exercise> git rebase -i HEAD~2
+error: Please commit or stash them.ise> git rebase -i
+error: Please commit or stash them.
+Saved working directory and index state WIP on main
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exerc
+Successfully rebased and updated refs/heads/main.
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git rebase -i HEAD~2
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git reset HEAD^PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git add test3.md
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git commit -m "created third file"
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 test3.mdise> git add test4.mdise> git commit -m "created fourth file"
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git rebase -i HED~2
+fatal: invalid upstream 'HED~2'
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exerc
+Successfully rebased and updated refs/heads/main.
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> ise> git add unwanted.txt
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exerc
+[main d3ac84f] unwanted commit
+ 1 file changed, 1 insertion(+)
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exerc
+Current branch main is up to date.
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git rebase -i HEAD~3
+Successfully rebased and updated refs/heads/main.ise> git checkout -b ft/branch
+Switched to a new branch 'ft/branch'
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git add test5.mdise> git commit -m "content of test5 uptodate"
+[ft/branch 57717b5] content of test5 uptodate
+ create mode 100644 test5.md
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exerc
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 5 commits.  (use "git push" to publish your local commits)
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git cherry-pick [57717b5]
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exerc
+fatal: bad revision '[ft/branch'
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git cherry-pick 57717b5
+[main 3c29c44] content of test5 uptodate
+ Date: Wed Jun 10 16:05:33 2026 +0200
+ 1 file changed, 1 insertion(+)
+ create mode 100644 test5.md
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> 
+PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git log --graph --oneline --all
+* 3c29c44 (HEAD -> main) content of test5 uptodate
+| * 57717b5 (ft/branch) content of test5 uptodate
+|/  
+* d3ac84f unwanted commit
+* b544c40 created fourth file
+* f7c02de created third file
+| *   b27f26f (refs/stash) WIP on main: 53a6f1c adding test4.md and update project
+| |\  
+| | * 6836390 index on main: 53a6f1c adding test4.md and update project
+| |/  
+| * 53a6f1c adding test4.md and update project
+|/  
+* fe0d9a2 chore:create another file
+* 0650585 chore:create initial file
+* e4744a0 (origin/main, origin/HEAD) Update README.
+md
+* 3083f66 Update README
+* 826eba3 Update README
+* 86ec50c refactor: update README
+* be0f35c Update README.md
+* 6483bd6 Update README.md
+* 9dbca11 Update README.md
+*   7cd7a29 Merge pull request #1 from HIRWA13/chor
+e/refine-exercises
+|\  
+| * bf8e72c Update README.md
+| * e632651 refactor: clean and update exercise str
+ucture
+| * aabb257 refactor: create branch from a commit
+| *   4f71b9f refactor: update exercises
+| |\  
+| |/  
+|/|   
+* | 6e0e33f refactor: Update README.md
+| * 6448eeb refactor: update readme file
+| * 013976b refactor: update exercises
+| * 23ea742 refactor: update and remove mistakes
+| * 248fb71 refactor: Update Exercises
+|/  
+* 82125a9 refactor: Update README.md
+* 2ceafa5 refactor: update README
+* ea7834e chore: add part one exercises
+(END)
+| |/  
+|/|   
+* | 6e0e33f refactor: Update README.md
+| * 6448eeb refactor: update readme file
+| * 013976b refactor: update exercises
+| * 23ea742 refactor: update and remove mistakes
+| * 248fb71 refactor: Update Exercises
+|/  
+* 82125a9 refactor: Update README.md
+* 2ceafa5 refactor: update README
+* ea7834e chore: add part one exercises
+```
