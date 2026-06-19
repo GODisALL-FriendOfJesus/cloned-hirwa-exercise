@@ -205,9 +205,10 @@ Before starting this exercise, Go through **Branching Model** and **Contribution
 
 ### Part2 
 
+
 ```bash
 
-##exercise1
+### exercise1
 
 
 PS C:\Users\Malaika\cloned-hirwa-exercise\Git-exercise> git init 
